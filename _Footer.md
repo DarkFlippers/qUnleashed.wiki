@@ -1,0 +1,1 @@
+[Releases](https://github.com/DarkFlippers/qUnleashed/releases) · [Issues](https://github.com/DarkFlippers/qUnleashed/issues) · [Unleashed firmware](https://github.com/DarkFlippers/unleashed-firmware) · [Telegram](https://t.me/flipperzero_unofficial) · [Discord](https://discord.unleashedflip.com)
