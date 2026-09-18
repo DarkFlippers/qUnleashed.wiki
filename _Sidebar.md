@@ -10,6 +10,7 @@
 - [[Settings]]
 
 **Reference**
+- [[Permissions]]
 - [[Error Codes]]
 - [[Bug Report]]
 - [[Translations]]

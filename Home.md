@@ -29,5 +29,6 @@ It connects to the Flipper over **BLE or USB**, installs firmware updates and re
 
 ## Reference
 
+- [[Permissions]] — what the app asks for, when and why; where your files are kept
 - [[Error Codes]] — every error the app shows, grouped by where it appears
 - [[Translations]] — Crowdin, what must not be edited by hand
